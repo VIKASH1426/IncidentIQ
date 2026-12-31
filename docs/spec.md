@@ -1,6 +1,6 @@
 # IncidentIQ: MVP specification
 
-Status: DRAFT, waiting for founder approval.
+Status: APPROVED on 2026-12-30.
 Scope: the four-week MVP. Later phases are listed under NICE.
 
 ## 1. Problem
